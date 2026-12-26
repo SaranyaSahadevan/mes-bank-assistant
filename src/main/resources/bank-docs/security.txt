@@ -1,0 +1,9 @@
+MES Bank Security (sample data)
+
+Passwords and PINs: MES Bank staff never ask for a password, PIN or full card number by phone, email or chat. Customers must never share these details with anyone.
+
+Phishing: Messages that ask the customer to log in through a link are likely phishing. Customers should open the mobile app directly and report suspicious messages to security@mesbank.example.
+
+Strong authentication: Payments above 30 EUR and all logins on a new device require strong customer authentication with the mobile app.
+
+Reporting fraud: If a customer sees a payment they did not make, they should block the card and report it in the app within 13 months. The bank investigates and informs the customer within 10 working days.

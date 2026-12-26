@@ -1,0 +1,9 @@
+MES Bank Contact and Support (sample data. MES Bank is a fictional bank.)
+
+Customer service phone: +000 000 0000 (sample number). Customer service is available Monday to Friday from 8:00 to 20:00 and Saturday from 9:00 to 15:00.
+
+Website and email: The customer service contact page is on www.mesbank.example/contact. Customers can write to support@mesbank.example. The bank answers emails within 2 working days.
+
+Documents with phone numbers: The customer service number is printed on the back of every card, on every monthly account statement and in the welcome letter that customers receive when they open an account.
+
+Branches: Customers can visit any MES Bank branch during opening hours. Branch addresses are listed on the website.

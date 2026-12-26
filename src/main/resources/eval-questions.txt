@@ -1,0 +1,11 @@
+# question|keywords that must appear in the answer (separated by ;)|document that should be found (TOOL / NONE for special cases)
+What is the fee for replacing a lost card?|10|fees.txt
+What is the daily limit for ATM cash withdrawals?|500|cards.txt
+How long can a consumer loan last?|84|loans.txt
+Do contactless payments need a PIN?|50|cards.txt
+Will bank staff ask for my PIN by phone?|never|security.txt
+What is the minimum down payment for a mortgage?|15|loans.txt
+What is the fee for an international transfer outside SEPA?|8|fees.txt
+What is the balance of account ACC-1001?|540.75|TOOL
+How can I contact customer service?|mesbank.example|contact.txt
+What is the weather in Riga tomorrow?||NONE

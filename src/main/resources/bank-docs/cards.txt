@@ -1,0 +1,9 @@
+MES Bank Cards (sample data)
+
+Debit card limits: The default daily limit for ATM cash withdrawals is 500 EUR. The default daily limit for purchases is 2000 EUR. Customers can change the limits in the mobile app.
+
+Blocking a card: If a card is lost or stolen, block it immediately in the mobile app under Cards, or call the 24 hour hotline +000 000 0000 (sample number). A card that was reported stolen cannot be unblocked.
+
+Contactless payments: Contactless payments up to 50 EUR do not need a PIN. After five contactless payments in a row, the customer must enter the PIN once.
+
+Card expiry: Cards are valid for 4 years. A new card is sent automatically 30 days before the old one expires.

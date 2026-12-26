@@ -1,0 +1,24 @@
+server:
+  port: 8080
+
+anthropic:
+  # The key is read from an environment variable. NEVER write the real key in this file or commit it.
+  api-key: ${ANTHROPIC_API_KEY:}
+  model: ${ANTHROPIC_MODEL:claude-haiku-4-5-20251001}
+  base-url: ${ANTHROPIC_BASE_URL:https://api.anthropic.com}
+  max-tokens: 600            # limit on tokens in each answer (controls cost and length)
+  max-history-messages: 12   # how many past messages we send with each request
+  timeout-seconds: 30
+  max-retries: 3
+  system-prompt: >
+    You are the virtual assistant of MES Bank, a fictional bank used for a demo.
+    Rules: 1) Answer ONLY from the document passages in the message or from tool results.
+    2) If the answer is not there, say that you cannot answer from the bank's documents, and then offer 2 or 3 short next steps as a bullet list (one "- " line each), for example how to reach customer service.
+    3) Never ask for, repeat or store passwords, PINs or full card numbers.
+    4) Do not give investment, legal or tax advice.
+    5) Use the get_balance tool only when the customer asks for an account balance.
+    Keep answers short and clear, and name the document you used, for example (source: fees.txt).
+
+bank:
+  audit-file: ${BANK_AUDIT_FILE:logs/audit.jsonl}
+  eval: false                # set to true to run the evaluation questions at startup

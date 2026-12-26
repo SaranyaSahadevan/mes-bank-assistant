@@ -1,0 +1,9 @@
+MES Bank Loans (sample data)
+
+Consumer loan: Consumer loans are available from 500 EUR to 25000 EUR for 6 to 84 months. The annual interest rate starts from 7.9 percent, depending on the customer's credit assessment.
+
+Loan application: To apply, a customer must be at least 18 years old, have a regular income and live in the euro area. The decision is usually given within 1 working day.
+
+Early repayment: A consumer loan can be repaid early at any time. The bank charges an early repayment fee of up to 1 percent of the repaid amount.
+
+Mortgage: A mortgage requires a down payment of at least 15 percent of the property price. The maximum mortgage term is 30 years.

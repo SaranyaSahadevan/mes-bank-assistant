@@ -1,0 +1,11 @@
+MES Bank Fees (sample data. MES Bank is a fictional bank.)
+
+Monthly account fee: The Standard account costs 3 EUR per month. The Student account has no monthly fee.
+
+Card replacement fee: Replacing a lost, stolen or damaged debit card costs 10 EUR. A replacement card is delivered within 5 working days. Express delivery within 2 working days costs an extra 15 EUR.
+
+ATM withdrawals: Withdrawals at MES Bank ATMs are free. Withdrawals at other banks' ATMs in the euro area cost 2 EUR per withdrawal. Withdrawals outside the euro area cost 3 EUR plus 1 percent of the amount.
+
+Transfers: SEPA transfers in euro are free. Instant transfers cost 0.50 EUR each. International transfers outside SEPA cost 8 EUR per transfer.
+
+Statements: Online statements are free. A paper statement sent by post costs 2 EUR per month.
