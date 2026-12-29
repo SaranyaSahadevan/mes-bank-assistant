@@ -49,7 +49,7 @@ src/test/    unit tests (13 tests)
 
 - Java 21
 - Maven (or IntelliJ IDEA, which includes it)
-- An Anthropic API key with some credit (https://console.anthropic.com). The demo needs very little: a few cents for hundreds of questions
+- An Anthropic API key with some credit (https://console.anthropic.com). The demo needs very little: well under a dollar for hundreds of questions
 
 ## Run
 
@@ -116,7 +116,7 @@ The evaluation set (`src/main/resources/eval-questions.txt`) has questions about
 
 To run it, set `BANK_EVAL=true`. The app asks each question, checks that the answer contains the expected facts, and prints a summary.
 
-**Result with ANTHROPIC_MODEL-4-5:** 9 of 9 checked questions passed. Average latency about 1.3 s per answer, roughly 990 input and 70 output tokens per question.
+**Result with claude-haiku-4-5:** 9 of 9 checked questions passed. Average latency about 1.3 s per answer, roughly 990 input and 70 output tokens per question.
 
 ## Limitations
 
